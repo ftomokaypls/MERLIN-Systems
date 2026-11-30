@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "Watching", // required by Discord API, not shown in the client
         state: "Monitoring 100+ Users",     // this is what people actually see
-        type: 4,               // Custom
+        type: 3,               // Custom
       },
     ],
   },
