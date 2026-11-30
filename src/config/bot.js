@@ -23,7 +23,7 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Watching", // required by Discord API, not shown in the client
+        name: "Server Management Made Easy", // required by Discord API, not shown in the client
         state: "MERLIN Systems - Monitoring 100+ Users",     // this is what people actually see
         type: 3,               // Custom
       },
