@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Streaning", // required by Discord API, not shown in the client
+        name: "Playing", // required by Discord API, not shown in the client
         state: "Monitoring 100+ Users",     // this is what people actually see
-        type: 1,               // Custom
+        type: 0,               // Custom
       },
     ],
   },
