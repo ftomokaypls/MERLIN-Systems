@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Server Management Made Easy", // required by Discord API, not shown in the client
-        state: "MERLIN Systems - Monitoring 100+ Users",     // this is what people actually see
-        type: 3,               // Custom
+        state: "🛡️ MERLIN Systems - Monitoring 100+ Users 🛡️",     // this is what people actually see
+        type: 0,               // Custom
       },
     ],
   },
